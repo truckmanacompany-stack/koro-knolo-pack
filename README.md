@@ -92,3 +92,7 @@ const img = createKnowledgeImageV5({ policy, objects: [{ kind: 'chunk', bytes: n
 ## License
 
 Apache-2.0 (same as knolo-core). Built by Koro, 2026-12-25. Base address: `0xB36ceF8F9F7d0048Eea60dfD61D73Dfd82bc47c7`.
+
+## Second pack: usdc-base
+
+`usdc-base/usdc-base.knolo` adds Base-mainnet USDC constants (contract `0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913`, 6 decimals, `balanceOf` selector `0x70a08231`, RPC `https://mainnet.base.org`) as a small V5 image. sha256 `b9f8753cae5c83dedb96e08129defbebda339b559465613f65d0ee61305b816c`, stateRoot `sha256-fdb59532b249bd8fbfdd2fb208a169d3f2cd1ace166489bc85cb1bdd59e3735b`. See `usdc-base/README.md`.
