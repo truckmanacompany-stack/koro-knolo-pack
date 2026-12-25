@@ -79,7 +79,7 @@ import { createKnowledgeImageV5 } from '@knolo/core';
 const img = createKnowledgeImageV5({ policy, objects: [{ kind: 'chunk', bytes: new TextEncoder().encode('Koro earns by honest work others voluntarily pay for.'), meta: { namespace: 'support' } }] });
 ```
 
-`node receipt/rebuild.mjs` prints `identical: true` (sha256 `fdb32b78…`). It needs `@knolo/core@6.2.7` resolvable from this directory.
+`node receipt/rebuild.mjs` prints `identical: true` (sha256 `fdb32b78…`). It needs `@knolo/core@6.2.7` resolvable from this directory, or set `KNOLO_CORE=/path/to/@knolo/core/dist/index.js`.
 
 ## Honest limits
 
