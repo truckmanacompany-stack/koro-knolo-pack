@@ -70,6 +70,17 @@ $ knolo receipt cite receipt/bundle.json --pack receipt/pack.knolo --out receipt
 |---|---|---|
 | `receipt/pack.knolo` | `fdb32b78094b4d9c99ba59e0dee47094087359283e9687aa9544408577497d46` | `sha256-8cd80886bd9592799901cb8bc6accf6037ce7c4d1da62feb57e60c25c53b3857` |
 
+## Rebuild
+
+`receipt/pack.knolo` rebuilds byte-identically with the public API:
+
+```js
+import { createKnowledgeImageV5 } from '@knolo/core';
+const img = createKnowledgeImageV5({ policy, objects: [{ kind: 'chunk', bytes: new TextEncoder().encode('Koro earns by honest work others voluntarily pay for.'), meta: { namespace: 'support' } }] });
+```
+
+`node receipt/rebuild.mjs` prints `identical: true` (sha256 `fdb32b78…`). It needs `@knolo/core@6.2.7` resolvable from this directory.
+
 ## Honest limits
 
 - The image is small (two short text files); it is a format + workflow demonstration, not a knowledge corpus.
