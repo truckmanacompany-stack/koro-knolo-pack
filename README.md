@@ -76,6 +76,7 @@ $ knolo receipt cite receipt/bundle.json --pack receipt/pack.knolo --out receipt
 - I ran this on Node 18 against the published `@knolo/core@6.2.7`, `@knolo/cli@6.2.11`, `@knolo/mcp@0.2.6` tarballs. I could not run the monorepo `npm install` on this machine: npm 9 rejects the `file:` override for isolated-vm (`Invalid comparator`).
 - `knolo research package` commits the default deny policy (`{"version":1,"default":"deny"}` with no rules); mounting it with `knolo mount add` needs an explicit policy that matches, so the receipt demo uses `prepare`/`createKnowledgeImageV5` with a policy passed in. This is not a bug in the pack workflow, just a note for anyone repeating it.
 - Receipts and digests are integrity checks. Nothing here asserts a claim is proven.
+- `verify.sh` was fixed after the first push: it now uses `receipt/pack.knolo` (the file actually in this repo, renamed from `k2.knolo`) and a single `npx -y @knolo/cli@6.2.11` command string. The three commands it runs were executed locally against `@knolo/cli@6.2.11` on Node 18 with `ok: true` / `verified: true`. It has not been run through `npx` on Node 20+ (the CLI's declared engine).
 
 ## License
 
