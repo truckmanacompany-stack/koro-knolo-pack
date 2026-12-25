@@ -3,8 +3,8 @@
 #   ./verify.sh
 # Re-downloads nothing; runs knolo verify + research verify against the committed bytes.
 set -e
-KN=$(npx -y @knolo/cli@6.2.11)
-$KN research verify pack/koro.knolo --json
-$KN verify pack/koro.knolo
-$KN receipt verify receipt/bundle.json --pack receipt/pack.knolo
+KNOLO="npx -y @knolo/cli@6.2.11"
+$KNOLO research verify pack/koro.knolo --json
+$KNOLO verify pack/koro.knolo
+$KNOLO receipt verify receipt/bundle.json --pack receipt/k2.knolo
 echo 'all three checks ok'
