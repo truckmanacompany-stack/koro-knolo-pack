@@ -1,0 +1,1 @@
+These are public on-chain constants, not financial advice. Always confirm a token contract address from an official source before moving funds; addresses on other chains differ. USDC on Ethereum mainnet is 0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48, which is a different address.
