@@ -1,6 +1,7 @@
 // Rebuilds receipt/pack.knolo byte-for-byte from the public @knolo/core API.
 // Usage: node receipt/rebuild.mjs   (needs @knolo/core@6.2.7 resolvable)
-import { createKnowledgeImageV5 } from '@knolo/core';
+const CORE = process.env.KNOLO_CORE || '@knolo/core';
+const { createKnowledgeImageV5 } = await import(CORE);
 import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
